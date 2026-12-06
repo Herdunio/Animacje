@@ -101,3 +101,4 @@ Przeznaczenie: główna referencja wizualna postaci do animacji i kolejnych gene
 - **2026-12-06 / v1.3:** dopisanie kanonicznego wzrostu Sabiny: 160 cm; dodanie zasady zachowania proporcji względem pozostałych postaci.
 - **2026-12-06 / v1.4:** wydłużenie włosów: długie, obfite loki opadające za ramiona do wysokości pach; aktualizacja karty wizualnej i promptu.
 - **2026-12-06 / v1.5:** dodanie szalonego, szelmowskiego charakteru; ustalenie stałego kucyka, bluzy jako jedynego stroju podczas szycia i szpilek trzymanych w ustach; delikatne wyszczuplenie twarzy i zmniejszenie policzków o około 10% bez zmiany oczu, nosa i ust.
+- **2026-12-06 / v1.6:** korekta karty wizualnej: przywrócenie wyraźnie dużego biustu przy zachowaniu szelmowskiej mimiki i pozostałych cech wersji 1.5.
