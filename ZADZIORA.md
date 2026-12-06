@@ -1,4 +1,4 @@
-# Ruda bohaterka warsztatu — kanoniczna karta v1
+# Zadziora — kanoniczna karta bohaterki warsztatu v1
 
 **Status:** wersja robocza do zatwierdzenia po teście w Kling AI.
 
@@ -15,7 +15,7 @@ Dorosła rudowłosa kobieta o jasnej cerze, zielonych oczach i piegach na nosie 
 
 ## Referencja bazowa
 
-`RUDA_clean_reference_v1.png` — pełna sylwetka, widok z przodu, neutralna poza A, białe tło.
+`ZADZIORA_clean_reference_v1.png` — pełna sylwetka, widok z przodu, neutralna poza A, białe tło.
 
 ## Zasady użycia
 
