@@ -1,6 +1,6 @@
 # Sabina - kanoniczny opis postaci
 
-**Status:** wersja 1.1 — postać zatwierdzona do dalszego rozwijania  
+**Status:** wersja 1.2 — postać zatwierdzona do dalszego rozwijania  
 **Rola:** krawcowa, projektantka i naprawiaczka ubrań  
 **Świat:** projekt „Animowana modelka”  
 **Typ assetu:** recurring character / character bible  
@@ -21,19 +21,19 @@ Te elementy muszą pozostać spójne w każdej kolejnej generacji:
 - duże ciepłe piwno-zielone oczy;
 - wyraźne, miękko zaokrąglone brwi;
 - szeroki, szczery uśmiech, często z lekko uniesionymi kącikami ust;
-- kobieca, naturalnie pełniejsza sylwetka z **wyraźnie pełniejszym biustem**, prezentowanym naturalnie i bez seksualizacji;
+- kobieca, naturalnie pełniejsza sylwetka z **dużym, obfitym biustem**, prezentowanym naturalnie, proporcjonalnie i bez seksualizacji;
 - spokojna, otwarta mowa ciała i życzliwy kontakt wzrokowy.
 
 ## Kanoniczny wygląd animacyjny
 
 Sabina jest stylizowaną postacią 3D do rodzinnej animacji: ekspresyjną, atrakcyjną i lekko baśniową, ale nadal wiarygodną anatomicznie. Ma duże, czytelne oczy, miękkie kształty, wyraźną mimikę i ciepłe, filmowe oświetlenie. To **oryginalny styl wysokiej jakości animacji rodzinnej**, a nie imitacja konkretnego studia, filmu ani franczyzy.
 
-Jej sylwetka powinna być łatwa do rozpoznania z daleka: burza ciemnych blond loków, okrągłe okulary, pełniejszy biust, musztardowy kardigan i turkusowy fartuch krawiecki tworzą podstawowy zestaw znaków rozpoznawczych.
+Jej sylwetka powinna być łatwa do rozpoznania z daleka: burza ciemnych blond loków, okrągłe okulary, duży biust, musztardowy kardigan i turkusowy fartuch krawiecki tworzą podstawowy zestaw znaków rozpoznawczych.
 
 ## Strój bazowy — kanoniczny
 
 - musztardowo-żółty dzianinowy kardigan z podwiniętymi rękawami;
-- kremowa bluzka z prostym, delikatnym dekoltem, dopasowana naturalnie do pełniejszego biustu;
+- kremowa bluzka z prostym, delikatnym dekoltem, skrojona naturalnie i wygodnie dla dużego biustu;
 - turkusowo-szałwiowy fartuch krawiecki z kieszenią z przodu;
 - mały haftowany kwiatek na piersi fartucha — znak rozpoznawczy Sabiny;
 - ciemne spodnie z podwiniętymi nogawkami;
@@ -41,7 +41,7 @@ Jej sylwetka powinna być łatwa do rozpoznania z daleka: burza ciemnych blond l
 - miękka żółta taśma krawiecka jako często używany rekwizyt;
 - poduszeczka na szpilki oraz kolorowe nici jako rekwizyty pomocnicze.
 
-Fartuch i kardigan powinny układać się wiarygodnie na pełniejszym biuście. Unikaj zbyt ciasnego stroju, przesadnego dekoltu i stylizacji glamour.
+Fartuch i kardigan powinny układać się wiarygodnie na dużym biuście. Sylwetka ma być widoczna, ale nie seksualizowana: unikaj zbyt ciasnego stroju, przesadnego dekoltu i stylizacji glamour.
 
 Kolorystyka: **musztarda + turkus/szałwia + krem + ciepły brąz + ciemny blond/miód włosów**. Stroje okazjonalne mogą się zmieniać, ale powinny zachować co najmniej dwa z tych kolorów albo motyw haftowanego kwiatka.
 
@@ -66,10 +66,10 @@ Sabina jest cierpliwa, twórcza, praktyczna i ciepła. Lubi, kiedy rzeczy dostaj
 
 ## Zasady generowania
 
-1. Zawsze zachowuj okrągłe okulary, ciemny blond w naturalnych lokach, ciepły szeroki uśmiech i pełniejszy biust.
+1. Zawsze zachowuj okrągłe okulary, ciemny blond w naturalnych lokach, ciepły szeroki uśmiech i duży, obfity biust.
 2. Nie zmieniaj Sabiny w inną osobę przez zmianę wieku, koloru włosów, kształtu twarzy lub sylwetki.
 3. Unikaj nadmiernie glamour’owego wyglądu, bardzo szczupłej sylwetki, prostych włosów i sportowej stylizacji — Sabina ma wyglądać jak twórcza rzemieślniczka.
-4. Pełniejszy biust przedstawiaj naturalnie, przez wiarygodny krój odzieży i proporcje, bez seksualizacji.
+4. Duży biust przedstawiaj wyraźnie, naturalnie i proporcjonalnie, przez wiarygodny krój odzieży; nigdy go nie zmniejszaj ani nie spłaszczaj i nie seksualizuj postaci.
 5. W scenach zawodowych używaj fartucha, materiałów i przynajmniej jednego narzędzia krawieckiego.
 6. Zachowuj ciepłą, domową paletę i miękkie światło, chyba że scena wymaga innego oświetlenia.
 7. Nie dodawaj logotypów, napisów, marek ani przypadkowych znaków na ubraniach i rekwizytach.
@@ -78,7 +78,7 @@ Sabina jest cierpliwa, twórcza, praktyczna i ciepła. Lubi, kiedy rzeczy dostaj
 
 ## Prompt bazowy do kolejnych generacji
 
-> Sabina, recurring Polish seamstress character, adult woman with shoulder-length naturally curly dark blonde hair with warm honey and light brown tones, round thin dark-framed glasses, warm hazel-brown eyes, soft oval face, gentle full cheeks, kind open smile, naturally fuller feminine body with a noticeably fuller bust, realistic flattering clothing fit, never sexualized. Family-friendly cinematic 3D animation, original design, expressive but believable anatomy. Canonical outfit: mustard cardigan, cream blouse, teal-sage sewing apron with a small embroidered flower, dark rolled trousers, brown ankle boots. Include a yellow measuring tape and one sewing prop. Warm handcrafted textile details, cozy tailor studio, soft golden light, no logos, no text, no imitation of any specific studio or franchise.
+> Sabina, recurring Polish seamstress character, adult woman with shoulder-length naturally curly dark blonde hair with warm honey and light brown tones, round thin dark-framed glasses, warm hazel-brown eyes, soft oval face, gentle full cheeks, kind open smile, naturally full feminine body with a clearly large, ample bust, realistic flattering clothing fit that visibly accommodates her bust, never sexualized and never minimized. Family-friendly cinematic 3D animation, original design, expressive but believable anatomy. Canonical outfit: mustard cardigan, cream blouse, teal-sage sewing apron with a small embroidered flower, dark rolled trousers, brown ankle boots. Include a yellow measuring tape and one sewing prop. Warm handcrafted textile details, cozy tailor studio, soft golden light, no logos, no text, no imitation of any specific studio or franchise.
 
 ## Kanoniczny asset wizualny
 
@@ -93,3 +93,4 @@ Przeznaczenie: główna referencja wizualna postaci do animacji i kolejnych gene
 
 - **2026-12-06 / v1.0:** utworzenie postaci na podstawie dziewięciu zdjęć referencyjnych z folderu „Tutkowy dysk”; ustalenie wyglądu krawcowej, stroju bazowego, palety i promptu kanonicznego.
 - **2026-12-06 / v1.1:** korekta wyglądu: ciemniejszy blond z miodowymi tonami oraz wyraźnie pełniejszy biust; doprecyzowanie zasad naturalnego przedstawiania sylwetki; ujednolicenie konwencji nazw plików.
+- **2026-12-06 / v1.2:** doprecyzowanie, że Sabina ma duży, obfity biust; aktualizacja karty wizualnej i promptu, aby cecha była wyraźnie zachowywana w kolejnych generacjach.
