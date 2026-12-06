@@ -15,6 +15,7 @@ Postać została opracowana na podstawie dziewięciu zrzutów zdjęć Sabiny z I
 Te elementy muszą pozostać spójne w każdej kolejnej generacji:
 
 - dorosła kobieta o ciepłej, otwartej i sympatycznej prezencji;
+- wzrost kanoniczny: **160 cm**; w scenach zespołowych zachowuj tę wysokość jako punkt odniesienia względem innych postaci;
 - włosy średniej długości, mocno naturalnie kręcone, w kolorze **ciemnego blondu z ciepłymi miodowymi i jasnobrązowymi tonami**;
 - miękki, łagodny owal twarzy i delikatnie pełniejsze policzki;
 - okrągłe, cienkie okulary w ciemnej oprawie;
@@ -67,14 +68,15 @@ Sabina jest cierpliwa, twórcza, praktyczna i ciepła. Lubi, kiedy rzeczy dostaj
 ## Zasady generowania
 
 1. Zawsze zachowuj okrągłe okulary, ciemny blond w naturalnych lokach, ciepły szeroki uśmiech i duży, obfity biust.
-2. Nie zmieniaj Sabiny w inną osobę przez zmianę wieku, koloru włosów, kształtu twarzy lub sylwetki.
-3. Unikaj nadmiernie glamour’owego wyglądu, bardzo szczupłej sylwetki, prostych włosów i sportowej stylizacji — Sabina ma wyglądać jak twórcza rzemieślniczka.
-4. Duży biust przedstawiaj wyraźnie, naturalnie i proporcjonalnie, przez wiarygodny krój odzieży; nigdy go nie zmniejszaj ani nie spłaszczaj i nie seksualizuj postaci.
-5. W scenach zawodowych używaj fartucha, materiałów i przynajmniej jednego narzędzia krawieckiego.
-6. Zachowuj ciepłą, domową paletę i miękkie światło, chyba że scena wymaga innego oświetlenia.
-7. Nie dodawaj logotypów, napisów, marek ani przypadkowych znaków na ubraniach i rekwizytach.
-8. Wspólne sceny z innymi postaciami muszą utrzymywać ten sam poziom stylizacji 3D, proporcji i filmowego oświetlenia.
-9. Nazwy nowych plików i scen z Sabiną zaczynaj od `Sabina -`, a następnie dodawaj krótką funkcję lub sytuację, np. `Sabina - przy maszynie - karta sceny.md`.
+2. Traktuj **160 cm** jako kanoniczny wzrost Sabiny i zachowuj go względem innych postaci w ujęciach wspólnych.
+3. Nie zmieniaj Sabiny w inną osobę przez zmianę wieku, koloru włosów, kształtu twarzy lub sylwetki.
+4. Unikaj nadmiernie glamour’owego wyglądu, bardzo szczupłej sylwetki, prostych włosów i sportowej stylizacji — Sabina ma wyglądać jak twórcza rzemieślniczka.
+5. Duży biust przedstawiaj wyraźnie, naturalnie i proporcjonalnie, przez wiarygodny krój odzieży; nigdy go nie zmniejszaj ani nie spłaszczaj i nie seksualizuj postaci.
+6. W scenach zawodowych używaj fartucha, materiałów i przynajmniej jednego narzędzia krawieckiego.
+7. Zachowuj ciepłą, domową paletę i miękkie światło, chyba że scena wymaga innego oświetlenia.
+8. Nie dodawaj logotypów, napisów, marek ani przypadkowych znaków na ubraniach i rekwizytach.
+9. Wspólne sceny z innymi postaciami muszą utrzymywać ten sam poziom stylizacji 3D, proporcji i filmowego oświetlenia.
+10. Nazwy nowych plików i scen z Sabiną zaczynaj od `Sabina -`, a następnie dodawaj krótką funkcję lub sytuację, np. `Sabina - przy maszynie - karta sceny.md`.
 
 ## Prompt bazowy do kolejnych generacji
 
@@ -94,3 +96,4 @@ Przeznaczenie: główna referencja wizualna postaci do animacji i kolejnych gene
 - **2026-12-06 / v1.0:** utworzenie postaci na podstawie dziewięciu zdjęć referencyjnych z folderu „Tutkowy dysk”; ustalenie wyglądu krawcowej, stroju bazowego, palety i promptu kanonicznego.
 - **2026-12-06 / v1.1:** korekta wyglądu: ciemniejszy blond z miodowymi tonami oraz wyraźnie pełniejszy biust; doprecyzowanie zasad naturalnego przedstawiania sylwetki; ujednolicenie konwencji nazw plików.
 - **2026-12-06 / v1.2:** doprecyzowanie, że Sabina ma duży, obfity biust; aktualizacja karty wizualnej i promptu, aby cecha była wyraźnie zachowywana w kolejnych generacjach.
+- **2026-12-06 / v1.3:** dopisanie kanonicznego wzrostu Sabiny: 160 cm; dodanie zasady zachowania proporcji względem pozostałych postaci.
