@@ -16,7 +16,7 @@ Te elementy muszą pozostać spójne w każdej kolejnej generacji:
 
 - dorosła kobieta o ciepłej, otwartej i sympatycznej prezencji;
 - wzrost kanoniczny: **160 cm**; w scenach zespołowych zachowuj tę wysokość jako punkt odniesienia względem innych postaci;
-- włosy średniej długości, mocno naturalnie kręcone, w kolorze **ciemnego blondu z ciepłymi miodowymi i jasnobrązowymi tonami**;
+- włosy długie, mocno naturalnie kręcone, opadające za ramiona do wysokości pach, w kolorze **ciemnego blondu z ciepłymi miodowymi i jasnobrązowymi tonami**;
 - miękki, łagodny owal twarzy i delikatnie pełniejsze policzki;
 - okrągłe, cienkie okulary w ciemnej oprawie;
 - duże ciepłe piwno-zielone oczy;
@@ -29,7 +29,7 @@ Te elementy muszą pozostać spójne w każdej kolejnej generacji:
 
 Sabina jest stylizowaną postacią 3D do rodzinnej animacji: ekspresyjną, atrakcyjną i lekko baśniową, ale nadal wiarygodną anatomicznie. Ma duże, czytelne oczy, miękkie kształty, wyraźną mimikę i ciepłe, filmowe oświetlenie. To **oryginalny styl wysokiej jakości animacji rodzinnej**, a nie imitacja konkretnego studia, filmu ani franczyzy.
 
-Jej sylwetka powinna być łatwa do rozpoznania z daleka: burza ciemnych blond loków, okrągłe okulary, duży biust, musztardowy kardigan i turkusowy fartuch krawiecki tworzą podstawowy zestaw znaków rozpoznawczych.
+Jej sylwetka powinna być łatwa do rozpoznania z daleka: burza długich ciemnych blond loków sięgających do pach, okrągłe okulary, duży biust, musztardowy kardigan i turkusowy fartuch krawiecki tworzą podstawowy zestaw znaków rozpoznawczych.
 
 ## Strój bazowy — kanoniczny
 
@@ -67,7 +67,7 @@ Sabina jest cierpliwa, twórcza, praktyczna i ciepła. Lubi, kiedy rzeczy dostaj
 
 ## Zasady generowania
 
-1. Zawsze zachowuj okrągłe okulary, ciemny blond w naturalnych lokach, ciepły szeroki uśmiech i duży, obfity biust.
+1. Zawsze zachowuj okrągłe okulary, długie loki w ciemnym blondzie sięgające do pach, ciepły szeroki uśmiech i duży, obfity biust.
 2. Traktuj **160 cm** jako kanoniczny wzrost Sabiny i zachowuj go względem innych postaci w ujęciach wspólnych.
 3. Nie zmieniaj Sabiny w inną osobę przez zmianę wieku, koloru włosów, kształtu twarzy lub sylwetki.
 4. Unikaj nadmiernie glamour’owego wyglądu, bardzo szczupłej sylwetki, prostych włosów i sportowej stylizacji — Sabina ma wyglądać jak twórcza rzemieślniczka.
@@ -80,7 +80,7 @@ Sabina jest cierpliwa, twórcza, praktyczna i ciepła. Lubi, kiedy rzeczy dostaj
 
 ## Prompt bazowy do kolejnych generacji
 
-> Sabina, recurring Polish seamstress character, adult woman with shoulder-length naturally curly dark blonde hair with warm honey and light brown tones, round thin dark-framed glasses, warm hazel-brown eyes, soft oval face, gentle full cheeks, kind open smile, naturally full feminine body with a clearly large, ample bust, realistic flattering clothing fit that visibly accommodates her bust, never sexualized and never minimized. Family-friendly cinematic 3D animation, original design, expressive but believable anatomy. Canonical outfit: mustard cardigan, cream blouse, teal-sage sewing apron with a small embroidered flower, dark rolled trousers, brown ankle boots. Include a yellow measuring tape and one sewing prop. Warm handcrafted textile details, cozy tailor studio, soft golden light, no logos, no text, no imitation of any specific studio or franchise.
+> Sabina, recurring Polish seamstress character, adult woman 160 cm tall with long, abundant naturally curly dark blonde hair with warm honey and light brown tones, the curls falling below the shoulders to approximately armpit level, round thin dark-framed glasses, warm hazel-brown eyes, soft oval face, gentle full cheeks, kind open smile, naturally full feminine body with a clearly large, ample bust, realistic flattering clothing fit that visibly accommodates her bust, never sexualized and never minimized. Family-friendly cinematic 3D animation, original design, expressive but believable anatomy. Canonical outfit: mustard cardigan, cream blouse, teal-sage sewing apron with a small embroidered flower, dark rolled trousers, brown ankle boots. Include a yellow measuring tape and one sewing prop. Warm handcrafted textile details, cozy tailor studio, soft golden light, no logos, no text, no imitation of any specific studio or franchise.
 
 ## Kanoniczny asset wizualny
 
@@ -97,3 +97,4 @@ Przeznaczenie: główna referencja wizualna postaci do animacji i kolejnych gene
 - **2026-12-06 / v1.1:** korekta wyglądu: ciemniejszy blond z miodowymi tonami oraz wyraźnie pełniejszy biust; doprecyzowanie zasad naturalnego przedstawiania sylwetki; ujednolicenie konwencji nazw plików.
 - **2026-12-06 / v1.2:** doprecyzowanie, że Sabina ma duży, obfity biust; aktualizacja karty wizualnej i promptu, aby cecha była wyraźnie zachowywana w kolejnych generacjach.
 - **2026-12-06 / v1.3:** dopisanie kanonicznego wzrostu Sabiny: 160 cm; dodanie zasady zachowania proporcji względem pozostałych postaci.
+- **2026-12-06 / v1.4:** wydłużenie włosów: długie, obfite loki opadające za ramiona do wysokości pach; aktualizacja karty wizualnej i promptu.
