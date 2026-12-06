@@ -1,6 +1,6 @@
 # Sabina - Zadziora - przymiarka sukni w pracowni - opis sceny
 
-**Status:** wersja 1.0 — scena testowa zatwierdzona jako referencja  
+**Status:** wersja 1.1 — scena testowa zatwierdzona jako referencja  
 **Typ assetu:** scena / opis kanoniczny  
 **Miejsce:** pracownia Sabiny  
 **Data opracowania:** 2026-12-06
@@ -28,13 +28,13 @@ Scena ma być lekka, komediowa i pełna ciepłej energii pracowni. Nie jest scen
 ### Sabina
 
 - kanoniczna krawcowa o wzroście 160 cm;
-- długie, obfite ciemne blond loki sięgające do wysokości pach;
-- okrągłe okulary, duży biust, ciepły uśmiech;
-- musztardowy kardigan, kremowa bluzka, turkusowo-szałwiowy fartuch, ciemne spodnie i brązowe botki;
+- długie, obfite ciemne blond loki związane w kucyk, sięgające do wysokości pach;
+- okrągłe okulary, duży biust, ciepły i lekko szelmowski uśmiech;
+- praktyczna bluza z podwiniętymi rękawami, ciemne spodnie i wygodne buty; bez fartuszka;
 - stoi z boku Zadziory;
 - trzyma żółtą taśmę krawiecką i mierzy obwód Zadziory;
-- jest skupiona na pracy, ale uśmiechnięta i życzliwa;
-- jej postawa jest profesjonalna, spokojna i pełna satysfakcji z dobrze wykonywanego rzemiosła.
+- jest skupiona na pracy, ale uśmiechnięta, życzliwa i pełna figlarnej energii;
+- jej postawa jest profesjonalna, lecz spontaniczna i lekko szalona — może unieść brew, uśmiechnąć się krzywo albo wyglądać, jakby właśnie wpadła na genialny pomysł.
 
 ### Szyderczy bohater / użytkownik
 
@@ -76,7 +76,7 @@ Zadziora stoi w centrum, tak aby jej sylwetka i ekspresja były czytelne. Sabina
 ## Zasady ciągłości
 
 1. Zadziora pozostaje w czarnej bieliźnie wyłącznie w scenach zdejmowania wymiarów lub przymiarki przed uszyciem sukni.
-2. Sabina używa żółtej taśmy krawieckiej i ma długie loki do wysokości pach.
+2. Sabina używa żółtej taśmy krawieckiej, ma długie loki do wysokości pach związane w kucyk i występuje w bluzie, bez fartuszka.
 3. Szyderczy bohater siedzi na stole pod oknem, nie na stołku i nie na podłodze.
 4. Jego nogi zwisają swobodnie, a dłonie opierają się o blat.
 5. Okno pozostaje po lewej, stół krojczy pod nim, Sabina i maszyna do szycia po prawej.
@@ -94,3 +94,4 @@ Zadziora stoi w centrum, tak aby jej sylwetka i ekspresja były czytelne. Sabina
 ## Historia zmian
 
 - **2026-12-06 / v1.0:** utworzenie sceny testowej w pracowni Sabiny; ustalenie ustawienia trzech postaci, stroju Zadziory, pozycji Szyderczego bohatera na stole i przebiegu zdejmowania wymiarów.
+- **2026-12-06 / v1.1:** ujednolicenie wyglądu Sabiny z nowym kanonem: bluza zamiast fartuszka, stały kucyk i bardziej szelmowska energia.
