@@ -4,7 +4,7 @@
 
 ## Tożsamość wizualna
 
-Dorosła rudowłosa kobieta o jasnej cerze, zielonych oczach i piegach na nosie oraz policzkach. Włosy rude, upięte w niedbały kok z luźnymi pasmami. Sylwetka smukła i naturalna. Styl: spójna, filmowa animacja 3D.
+Dorosła rudowłosa kobieta o jasnej cerze, zielonych oczach i piegach na nosie oraz policzkach. Włosy rude, upięte w niedbały kok z luźnymi pasmami. Sylwetka smukła i naturalna. Wzrost kanoniczny: 168 cm. Styl: spójna, filmowa animacja 3D.
 
 ## Strój kanoniczny
 
