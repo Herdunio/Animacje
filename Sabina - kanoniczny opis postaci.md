@@ -38,7 +38,7 @@ Jej sylwetka powinna być łatwa do rozpoznania z daleka: długi ciemny blond ku
 - ciemne spodnie z podwiniętymi nogawkami;
 - wygodne buty robocze lub sportowe;
 - miękka żółta taśma krawiecka jako często używany rekwizyt;
-- szpilki trzymane między ustami podczas skupionej pracy;
+- szpilki mogą być trzymane między ustami podczas szycia, fastrygowania lub pracy wymagającej obu rąk;
 - kolorowe nici, nożyce i kreda krawiecka jako rekwizyty pomocnicze.
 
 Podczas szycia Sabina jest **zawsze tylko w bluzie** — bez fartuszka i bez dodatkowej odzieży roboczej. Bluza ma układać się wiarygodnie na dużym biuście. Sylwetka ma być widoczna, ale nie seksualizowana: unikaj zbyt ciasnego stroju, przesadnego dekoltu i stylizacji glamour.
@@ -49,7 +49,7 @@ Kolorystyka: **rdzawy/ceglasty, musztarda, turkus/szałwia, krem, ciepły brąz 
 
 Sabina pracuje w przytulnej pracowni krawieckiej opisanej w osobnym pliku **„Sabina - w pracowni krawieckiej - kanoniczny wystrój.md”**. Jej stałe otoczenie może zawierać: maszynę do szycia, stół krojczy, szpulki nici, kolorowe skrawki materiału, pudełka z guzikami, kredę krawiecką, nożyce, manekin krawiecki i ręcznie wykonane próbki.
 
-Najważniejszy rekwizyt w dłoni: **taśma krawiecka**. Najbardziej charakterystyczny nawyk: szpilki trzymane między ustami, gdy Sabina potrzebuje obu rąk. Drugorzędne rekwizyty: nożyce, próbnik materiałów, pudełko guzików lub mała filiżanka herbaty. Poduszeczka na szpilki nie jest jej podstawowym sposobem pracy.
+Najważniejszy rekwizyt w dłoni: **taśma krawiecka**. Charakterystyczny, ale sytuacyjny nawyk to trzymanie szpilek między ustami, gdy Sabina naprawdę potrzebuje obu rąk. W scenach rozmowy, mierzenia, prezentacji, pozowania i dumnego oglądania efektu jej usta pozostają wolne. Drugorzędne rekwizyty to nożyce, próbnik materiałów, pudełko guzików lub mała filiżanka herbaty. Poduszeczka na szpilki nie jest jej podstawowym sposobem pracy.
 
 ## Charakter
 
@@ -58,7 +58,7 @@ Sabina jest twórcza, ciepła i praktyczna, ale przede wszystkim ma **szalony, s
 ### Typowe zachowania
 
 - przy pracy nosi zawsze długi kucyk, który podskakuje przy gwałtownych ruchach;
-- trzyma kilka szpilek między ustami, kiedy obie ręce są zajęte materiałem;
+- sięga po szpilki do ust tylko wtedy, gdy obie ręce są zajęte materiałem; nie nosi ich tam bez powodu;
 - poprawia okulary jednym palcem, po czym robi minę „właśnie wymyśliłam coś genialnego”;
 - rozwija taśmę krawiecką z teatralnym, szelmowskim gestem;
 - mruży jedno oko, unosi brew albo uśmiecha się krzywo, gdy ma figlarny pomysł;
@@ -74,7 +74,7 @@ Sabina jest twórcza, ciepła i praktyczna, ale przede wszystkim ma **szalony, s
 4. Unikaj nadmiernie glamour’owego wyglądu, bardzo szczupłej sylwetki, prostych włosów i fartuszka — Sabina ma wyglądać jak twórcza rzemieślniczka w bluzie.
 5. Duży biust przedstawiaj wyraźnie, naturalnie i proporcjonalnie, przez wiarygodny krój odzieży; nigdy go nie zmniejszaj ani nie spłaszczaj i nie seksualizuj postaci.
 6. Podczas szycia Sabina ma być zawsze tylko w bluzie; nie dodawaj fartuszka.
-7. Jeśli scena pokazuje szycie lub skupioną pracę, dodaj szpilki trzymane między ustami, ale zachowaj bezpieczny, komediowy charakter ujęcia.
+7. Szpilki w ustach są opcjonalne i zależą od czynności: pokazuj je przy szyciu, fastrygowaniu lub pracy wymagającej obu rąk. W scenach rozmowy, mierzenia, prezentacji i pozowania usta Sabiny mają pozostać wolne.
 8. Zachowuj ciepłą, domową paletę i miękkie światło, chyba że scena wymaga innego oświetlenia.
 9. Nie dodawaj logotypów, napisów, marek ani przypadkowych znaków na ubraniach i rekwizytach.
 10. Wspólne sceny z innymi postaciami muszą utrzymywać ten sam poziom stylizacji 3D, proporcji i filmowego oświetlenia.
@@ -82,7 +82,7 @@ Sabina jest twórcza, ciepła i praktyczna, ale przede wszystkim ma **szalony, s
 
 ## Prompt bazowy do kolejnych generacji
 
-> Sabina, recurring Polish seamstress character, adult woman 160 cm tall with long abundant naturally curly dark blonde hair tied in a ponytail, the curls falling below the shoulders to approximately armpit level, round thin dark-framed glasses, warm hazel-brown eyes, subtly slimmer oval face with cheeks reduced by about 10 percent but still soft and healthy, unchanged large expressive eyes, same nose and mouth, naturally full feminine body with a clearly large ample bust. She has a lovable wild, spontaneous, mischievous personality: sly bright eyes, raised eyebrow, crooked playful grin, creative chaos. While sewing she wears ONLY a practical colorful sweatshirt/hoodie, never an apron, sleeves pushed up, with a few sewing pins held between her lips. Family-friendly cinematic 3D animation, original design, expressive believable anatomy, warm tailor studio, no logos, no text, no imitation of any specific studio or franchise.
+> Sabina, recurring Polish seamstress character, adult woman 160 cm tall with long abundant naturally curly dark blonde hair tied in a ponytail, the curls falling below the shoulders to approximately armpit level, round thin dark-framed glasses, warm hazel-brown eyes, subtly slimmer oval face with cheeks reduced by about 10 percent but still soft and healthy, unchanged large expressive eyes, same nose and mouth, naturally full feminine body with a clearly large ample bust. She has a lovable wild, spontaneous, mischievous personality: sly bright eyes, raised eyebrow, crooked playful grin, creative chaos. While sewing she wears ONLY a practical colorful sweatshirt/hoodie, never an apron, sleeves pushed up. Sewing pins may be held between her lips only when both hands are occupied; in dialogue, measuring, presentation and proud reaction scenes her mouth is free. Family-friendly cinematic 3D animation, original design, expressive believable anatomy, warm tailor studio, no logos, no text, no imitation of any specific studio or franchise.
 
 ## Kanoniczny asset wizualny
 
@@ -102,3 +102,4 @@ Przeznaczenie: główna referencja wizualna postaci do animacji i kolejnych gene
 - **2026-12-06 / v1.4:** wydłużenie włosów: długie, obfite loki opadające za ramiona do wysokości pach; aktualizacja karty wizualnej i promptu.
 - **2026-12-06 / v1.5:** dodanie szalonego, szelmowskiego charakteru; ustalenie stałego kucyka, bluzy jako jedynego stroju podczas szycia i szpilek trzymanych w ustach; delikatne wyszczuplenie twarzy i zmniejszenie policzków o około 10% bez zmiany oczu, nosa i ust.
 - **2026-12-06 / v1.6:** korekta karty wizualnej: przywrócenie wyraźnie dużego biustu przy zachowaniu szelmowskiej mimiki i pozostałych cech wersji 1.5.
+- **2026-12-09 / v1.7:** doprecyzowanie, że szpilki w ustach są opcjonalnym nawykiem zależnym od czynności, a nie stałym elementem każdej sceny.
