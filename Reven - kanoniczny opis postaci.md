@@ -2,7 +2,7 @@
 
 **Status:** wersja 1.0, koncepcja bazowa
 **Data utworzenia:** 2026-12-09
-**Powiązana karta wizualna:** `Reven - karta wizualna.png` — karta koncepcyjna, która została przypisana do Reven po rozdzieleniu jej od postaci Moniki
+**Powiązana karta wizualna:** `Reven - karta wizualna.png`
 
 ## Tożsamość
 
@@ -20,11 +20,15 @@ Reven nie jest animowaną wersją Moniki. Jej karta wizualna powstała jako osob
 - styl ubioru: nowoczesny, alternatywny, kobiecy, z elementami czerni, skóry i ciemnego burgundu;
 - bazowy zestaw: krótka czarna kurtka, ciemny burgundowy top, czarne spodnie lub szorty i cięższe buty.
 
-## Tatuaż rozpoznawczy
+## Tatuaże rozpoznawcze
 
-Na **prawym ramieniu Reven** znajduje się tatuaż przedstawiający **kruka połączonego z aniołem**. Motyw ma być czytelny, czarno-szary, ornamentalny i lekko mroczny. Kruk oraz anioł tworzą jeden kompozycyjny znak, a nie dwa przypadkowe, niezależne tatuaże.
+Reven zachowuje dokładnie tatuaże narysowane na jej karcie wizualnej. Nie należy zastępować ich tatuażem kruka z aniołem ani kopiować osobistego tatuażu Moniki.
 
-Tatuaż prawego ramienia jest obowiązkowym elementem postaci. Należy go pokazywać w ujęciach z odsłoniętym ramieniem. Nie przenosić go na lewe ramię, plecy ani udo. Nie zamieniać kruka w orła, nietoperza lub inną postać zwierzęcą. Nie usuwać motywu anioła.
+Na **prawym ramieniu Reven** znajduje się duży, gęsty tatuaż w czerni i szarości. Wzór jest ornamentalno-roślinny: ma liście, kwiatowe płatki, cieniowane elementy i miękkie, ilustracyjne przejścia. Kompozycja zaczyna się na barku, obejmuje górną część ramienia i przechodzi na przedramię. To jeden spójny rękaw, a nie kilka przypadkowych naklejek.
+
+Na **lewym udzie Reven**, wysoko pod linią biodra, znajduje się szeroki czarno-szary tatuaż ornamentalny. Składa się z poziomego pasa z powtarzalnym geometrycznym wzorem oraz centralnego, wydłużonego motywu opadającego w dół. Tatuaż ma pozostać po lewej stronie ciała i mieć tę samą skalę oraz układ jak na karcie wizualnej.
+
+Oba tatuaże są obowiązkowymi elementami postaci. Nie upraszczać ich do małych symboli, nie zmieniać ich stron, nie dodawać kruka, anioła ani nowych motywów i nie usuwać ich w ujęciach z odsłoniętym ramieniem lub udem.
 
 ## Charakter ekranowy
 
@@ -34,6 +38,7 @@ Reven jest spokojna, pewna siebie i trochę tajemnicza. Może mieć suchy humor,
 
 - Reven pozostaje osobną postacią i nie może być opisywana jako Monika.
 - Zachowuj miedziano-rude włosy, grzywkę, jasne oczy, smukłą sylwetkę i alternatywny styl.
-- W scenach z widocznym prawym ramieniem zachowuj tatuaż kruka połączonego z aniołem.
+- W scenach z widocznym prawym ramieniem zachowuj dokładny czarno-szary rękaw ornamentalno-roślinny z karty wizualnej.
+- W scenach z widocznym lewym udem zachowuj szeroki pas ornamentalny z centralnym wydłużonym motywem.
 - Nie zmieniaj stron ciała.
 - Każdą zmianę wyglądu lub tatuażu dopisuj do tego pliku przed użyciem w kolejnych animacjach.
