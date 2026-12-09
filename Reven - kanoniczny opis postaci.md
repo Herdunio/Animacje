@@ -18,8 +18,10 @@ Reven nie jest animowaną wersją Moniki. Jej karta wizualna powstała jako osob
 - lekko wydłużona twarz, prosty nos i pełne usta;
 - smukła, proporcjonalna sylwetka;
 - wzrost kanoniczny: 170 cm;
-- styl ubioru: nowoczesny, alternatywny, kobiecy, z elementami czerni, skóry i ciemnego burgundu;
-- bazowy zestaw: krótka czarna kurtka, ciemny burgundowy top, czarne spodnie lub szorty i cięższe buty.
+- styl ubioru: nowoczesny, alternatywny i kobiecy, oparty na czarnej skórze oraz koronkowych detalach;
+- bazowy zestaw: dopasowane czarne skórzane spodnie, czarny koronkowy stanik z nieprzezroczystą podszewką, rozpięta czarna ramoneska i wysokie czarne buty na obcasie.
+- ramoneska pozostaje rozpięta, aby widoczny był koronkowy top i tatuaż prawego ramienia;
+- strój jest stylizowany, dorosły i nie przedstawia nagości.
 
 ## Tatuaże rozpoznawcze
 
