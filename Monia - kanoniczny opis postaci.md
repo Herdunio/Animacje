@@ -75,3 +75,7 @@ Unikać: innego koloru włosów, braku grzywki w ujęciu bazowym, zmiany pieprzy
 - `IMG_20250524_201018.jpg` — naturalne selfie, półprofil
 
 Każdą zmianę wyglądu postaci należy dopisać do tej karty przed wykorzystaniem zmienionej wersji w kolejnych animacjach.
+
+## Powiązana karta wizualna
+
+Wizualna karta referencyjna: `Monia - karta wizualna.png`.
