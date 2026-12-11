@@ -18,6 +18,12 @@ Profil jest osobnym testem, a nie dekoracyjnym ujęciem. Pozwala sprawdzić wysu
 
 W aktualnej karcie popiersia delikatnie wzmocniono kości policzkowe, spłaszczono i wyrównano przejście czoło–nos w profilu oraz skrócono odległość między dolną wargą a brodą. Broda zachowała swój zaokrąglony kształt. Korekta ma poprawić podobieństwo do Moniki, ale karta nadal pozostaje malowaną interpretacją animowaną, a nie renderem zdjęcia.
 
+## Robocza karta sylwetki Moniki
+
+Powstała osobna karta pełnej sylwetki Moniki. Zachowuje zatwierdzoną twarz V2 jako główną referencję, używa postury Reven tylko do ustawienia pozy, przyjmuje 170 cm jako założenie produkcyjne, zmniejsza biust i pokazuje czyste ciało w pełnym stroju. Pełne spodnie zakrywają oba uda, więc karta nie rozstrzyga wyglądu tatuażu na lewym udzie.
+
+Karta jest roboczą bazą modelowania. Tatuaże Moniki opisane w kanonie pozostają obowiązujące w ujęciach, w których ciało jest odsłonięte.
+
 ## Wzrost Reven i Zadziory
 
 Reven ma 170 cm, a Zadziora 168 cm. Różnica 2 cm jest mała i pozwala na naturalne wspólne sceny. Nie należy sztucznie wyrównywać postaci ani tworzyć kompozycji, w której jedna wygląda na znacznie większą.

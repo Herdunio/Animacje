@@ -54,6 +54,10 @@ Najpierw użyj `Monia - karta popiersia twarzy.png`. Następnie porównaj wynik 
 - naturalne proporcje twarzy i sylwetki;
 - tatuaże pozostają po właściwych stronach ciała.
 
+### Robocza karta sylwetki
+
+Karta `Monia - karta sylwetki czyste ciało v1.png` jest roboczą kartą sylwetki. Przyjmuje 170 cm jako założenie produkcyjne, mniejszy naturalny biust i posturę Reven wyłącznie jako odniesienie pozy. Strój zakrywa oba uda, a ciało w tej karcie jest czyste i pozbawione widocznych tatuaży. Ogólny kanon tatuaży Moniki pozostaje bez zmian.
+
 ### Czego nie robić
 
 Nie używać karty Reven jako referencji Moniki. Nie robić z Moniki generycznej modelki, nie powiększać oczu, nie wyostrzać żuchwy, nie zmieniać nosa, nie usuwać pieprzyka i nie przenosić go na drugą stronę. Nie zmieniać rudych włosów na czarne, blond lub jaskrawo czerwone.
@@ -74,7 +78,7 @@ W Blenderze pracuj w jednostkach metrycznych. Przyjmij, że 1 Blender Unit oznac
 
 - Reven: 1,70 m.
 - Zadziora: 1,68 m.
-- Monika: wzrost nie został jeszcze zatwierdzony kanonicznie. Nie wpisuj liczby na podstawie zdjęcia. Używaj naturalnych proporcji do czasu osobnej decyzji.
+- Monika: dla bieżącej karty sylwetki przyjęto roboczo 1,70 m. Nie traktuj tej liczby jako pomiaru ze zdjęcia.
 
 ## Wspólne zasady wizualne
 

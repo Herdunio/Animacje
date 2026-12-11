@@ -16,7 +16,7 @@ Projekt tworzy spójny świat animowany z powtarzalnymi bohaterami, scenografiam
 
 | Postać | Opis kanoniczny | Karta wizualna | Główna referencja |
 |---|---|---|---|
-| Monika / Monia | `Monia - kanoniczny opis postaci.md` | `Monia - karta wizualna.png` | `Monia - karta popiersia twarzy.png` dla twarzy; 11 zdjęć z Google Drive dla rzeczywistego podobieństwa |
+| Monika / Monia | `Monia - kanoniczny opis postaci.md` | `Monia - karta wizualna.png`; roboczo: `Monia - karta sylwetki czyste ciało v1.png` | `Monia - karta popiersia twarzy.png` dla twarzy; 11 zdjęć z Google Drive dla rzeczywistego podobieństwa |
 | Reven | `Reven - kanoniczny opis postaci.md` | `Reven - karta wizualna.png` | aktualna karta wizualna Reven |
 | Zadziora | `ZADZIORA.md` | `ZADZIORA_clean_reference_v1.png` | `ZADZIORA_clean_reference_v1.png` |
 
@@ -38,7 +38,7 @@ Zmiana wyglądu, proporcji, wzoru tatuażu, stroju bazowego, wzrostu lub stylu w
 
 ## Ostatni stan
 
-- Monika: główna referencja twarzy to karta popiersia z frontem, trzema czwartymi i profilem.
+- Monika: główna referencja twarzy to karta popiersia z frontem, trzema czwartymi i profilem. Robocza karta sylwetki zakłada 170 cm, mniejszy biust, posturę Reven jako odniesienie pozy oraz czyste ciało zakryte pełnym strojem.
 - Reven: aktualny strój to czarne skórzane spodnie, czarny koronkowy top, rozpięta ramoneska i wysokie czarne buty.
 - Reven ma 170 cm.
 - Zadziora ma 168 cm.

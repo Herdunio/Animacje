@@ -1,6 +1,6 @@
 # Monia — kanoniczna karta postaci
 
-**Status:** wersja 1.2, baza referencyjna twarzy i sylwetki
+**Status:** wersja 1.3, baza referencyjna twarzy oraz roboczej sylwetki
 **Data utworzenia:** 2026-12-09
 **Źródło referencji:** folder `Monia/Monia/`, 11 zdjęć JPG z TUTKOWEGO dysku
 **Zastosowanie:** animacje, ilustracje, materiały promocyjne i sceny z udziałem Moniki
@@ -23,6 +23,10 @@ Twarz jest lekko wydłużona, z wysokimi kośćmi policzkowymi, prostym nosem, p
 
 Monia ma smukłą, kobiecą sylwetkę z wyraźną talią, długimi nogami i naturalnymi proporcjami. W animacji należy zachować rzeczywistą budowę ciała. Nie należy nadmiernie wydłużać nóg, zwężać talii ani zmieniać rysów w kierunku przypadkowej modelki.
 
+Dla bieżącej karty sylwetki przyjęto roboczy wzrost Moniki **170 cm**. Jest to założenie produkcyjne do ustawienia skali i proporcji w Blenderze.
+
+Robocza karta sylwetki używa postury Reven wyłącznie jako odniesienia dla pozy i ustawienia nóg. Nie przenosi tożsamości, twarzy ani tatuaży Reven na Monikę. W tej wersji zastosowano mniejszy, naturalny biust oraz pełne czarne spodnie zakrywające oba uda.
+
 Na zdjęciach widoczne są długie, ciemne paznokcie, zwykle w kolorze czarnym lub bardzo ciemnym. Ten detal może być zachowany w zbliżeniach dłoni.
 
 ## Tatuaże — elementy obowiązkowe
@@ -35,6 +39,8 @@ Tatuaże są częścią tożsamości postaci i powinny pojawiać się konsekwent
 4. **Brzuch:** mały, delikatny znak lub tatuaż w okolicy pępka, widoczny w części ujęć.
 
 Jeżeli szczegół tatuażu nie jest czytelny w danym kadrze, zachować jego położenie, skalę i ogólny czarno-szary charakter. Nie wymyślać nowego wzoru ani nie przenosić tatuażu na prawą stronę ciała.
+
+Karta `Monia - karta sylwetki czyste ciało v1.png` jest wariantem roboczym do modelowania sylwetki. Pokazuje ciało bez widocznych tatuaży i z pełnym zakryciem ud. Nie usuwa tatuaży z ogólnego kanonu Moniki; przy odsłoniętym ciele wracają one zgodnie z tą sekcją.
 
 ## Styl ubioru
 
@@ -79,6 +85,8 @@ Każdą zmianę wyglądu postaci należy dopisać do tej karty przed wykorzystan
 ## Powiązana karta wizualna
 
 Wizualna karta referencyjna: `Monia - karta wizualna.png`.
+
+Robocza karta sylwetki: `Monia - karta sylwetki czyste ciało v1.png`.
 
 ## Główna karta twarzy
 
