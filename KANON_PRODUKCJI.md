@@ -93,6 +93,10 @@ Nie twórz nowych wersji referencyjnych tylko dlatego, że generator wykonał in
 7. Dodaj plik do repozytorium i wykonaj commit.
 8. W commicie opisz zmianę jednym zdaniem.
 
+## Obowiązek aktualizacji po każdej postaci
+
+Po utworzeniu każdej nowej postaci trzeba zaktualizować jej opis kanoniczny, kartę wizualną, `README.md`, `KANON_PRODUKCJI.md` oraz `DECYZJE_PROJEKTOWE.md`, jeśli nowa postać wprowadza nową zasadę świata. Po każdej istotnej zmianie istniejącej postaci wykonaj ten sam zestaw aktualizacji. Nie zostawiaj wiedzy o postaci wyłącznie w rozmowie.
+
 ## Decyzje, których nie wolno dopowiadać
 
 Nie dopisuj wieku liczbowego, miejsca zamieszkania, historii osobistej, osobowości psychologicznej, dokładnego wzoru nieczytelnego tatuażu ani wzrostu Moniki, jeśli użytkownik tego nie zatwierdził. Można zaproponować wariant, ale propozycja nie staje się kanonem bez akceptacji.
