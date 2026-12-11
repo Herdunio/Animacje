@@ -1,6 +1,6 @@
 # Reven — kanoniczny opis postaci
 
-**Status:** wersja 1.1, koncepcja bazowa z korektą sylwetki
+**Status:** wersja 1.0, koncepcja bazowa
 **Data utworzenia:** 2026-12-09
 **Powiązana karta wizualna:** `Reven - karta wizualna.png`
 
@@ -18,8 +18,6 @@ Reven nie jest animowaną wersją Moniki. Jej karta wizualna powstała jako osob
 - lekko wydłużona twarz, prosty nos i pełne usta;
 - smukła, proporcjonalna sylwetka;
 - wzrost kanoniczny: 170 cm;
-- sylwetka: smukła, naturalna, oparta proporcjami na wcześniejszych zdjęciach Moniki;
-- biust: mniejszy i naturalny, bez przerysowania;
 - styl ubioru: nowoczesny, alternatywny i kobiecy, oparty na czarnej skórze oraz koronkowych detalach;
 - bazowy zestaw: dopasowane czarne skórzane spodnie, czarny koronkowy stanik z nieprzezroczystą podszewką, rozpięta czarna ramoneska i wysokie czarne buty na obcasie.
 - ramoneska pozostaje rozpięta, aby widoczny był koronkowy top i tatuaż prawego ramienia;
@@ -45,6 +43,5 @@ Reven jest spokojna, pewna siebie i trochę tajemnicza. Może mieć suchy humor,
 - Zachowuj miedziano-rude włosy, grzywkę, jasne oczy, smukłą sylwetkę i alternatywny styl.
 - W scenach z widocznym prawym ramieniem zachowuj dokładny czarno-szary rękaw ornamentalno-roślinny z karty wizualnej.
 - W scenach z widocznym lewym udem zachowuj szeroki pas ornamentalny z centralnym wydłużonym motywem.
-- W aktualnej wersji sylwetki nie projektuj ani nie koryguj tatuażu lewego uda; jego ostateczne opracowanie pozostaje odłożone.
 - Nie zmieniaj stron ciała.
 - Każdą zmianę wyglądu lub tatuażu dopisuj do tego pliku przed użyciem w kolejnych animacjach.

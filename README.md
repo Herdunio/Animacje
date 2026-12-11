@@ -40,7 +40,6 @@ Zmiana wyglądu, proporcji, wzoru tatuażu, stroju bazowego, wzrostu lub stylu w
 
 - Monika: główna referencja twarzy to karta popiersia z frontem, trzema czwartymi i profilem.
 - Reven: aktualny strój to czarne skórzane spodnie, czarny koronkowy top, rozpięta ramoneska i wysokie czarne buty.
-- Reven: aktualna sylwetka v2 jest smukła, naturalna i ma mniejszy biust; proporcje oparto na zdjęciach Moniki.
-- Reven ma 170 cm; tatuaż lewego uda pozostaje na razie poza zakresem korekty.
+- Reven ma 170 cm.
 - Zadziora ma 168 cm.
 - Różnica 2 cm nie wymaga korekty w scenach wspólnych.
