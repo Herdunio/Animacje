@@ -1,6 +1,6 @@
 # Monia — kanoniczna karta postaci
 
-**Status:** wersja 1.4, baza referencyjna twarzy oraz roboczej sylwetki
+**Status:** wersja 1.5, baza referencyjna twarzy, sylwetki i wariantów scenicznych
 **Data utworzenia:** 2026-12-09
 **Źródło referencji:** folder `Monia/Monia/`, 11 zdjęć JPG z TUTKOWEGO dysku
 **Zastosowanie:** animacje, ilustracje, materiały promocyjne i sceny z udziałem Moniki
@@ -87,6 +87,8 @@ Każdą zmianę wyglądu postaci należy dopisać do tej karty przed wykorzystan
 Wizualna karta referencyjna: `Monia - karta wizualna.png`.
 
 Robocza karta sylwetki: `Monia - karta sylwetki czyste ciało v1.png`.
+
+Wariant sceniczny brunetki: `Monia - karta wariantu brunetka biala bielizna paski.png`. Wariant zachowuje twarz i sylwetkę Moniki, ale zmienia włosy na ciemnobrązowe, brwi na ciemne, makijaż na mocniejszy, usta na ciemny odcień jagodowo-śliwkowy oraz strój na białą, nieprzezroczystą bieliznę i czarną marynarkę w białe pionowe paski.
 
 ## Główna karta twarzy
 

@@ -58,6 +58,8 @@ Najpierw użyj `Monia - karta popiersia twarzy.png`. Następnie porównaj wynik 
 
 Karta `Monia - karta sylwetki czyste ciało v1.png` jest roboczą kartą sylwetki w stylizowanym filmowym 3D. Przyjmuje 170 cm jako założenie produkcyjne, mniejszy naturalny biust i posturę Reven wyłącznie jako odniesienie pozy. Strój zakrywa oba uda, a ciało w tej karcie jest czyste i pozbawione widocznych tatuaży. Ogólny kanon tatuaży Moniki pozostaje bez zmian.
 
+Wariant `Monia - karta wariantu brunetka biala bielizna paski.png` jest osobnym wariantem scenicznym. Zmienia wyłącznie włosy, brwi, makijaż i strój: ciemne włosy, ciemne brwi, ostrzejszy makijaż, ciemniejsza szminka, biała bielizna i marynarka w pionowe paski. Nie zmienia tożsamości ani bazowych proporcji Moniki.
+
 ### Czego nie robić
 
 Nie używać karty Reven jako referencji Moniki. Nie robić z Moniki generycznej modelki, nie powiększać oczu, nie wyostrzać żuchwy, nie zmieniać nosa, nie usuwać pieprzyka i nie przenosić go na drugą stronę. Nie zmieniać rudych włosów na czarne, blond lub jaskrawo czerwone.

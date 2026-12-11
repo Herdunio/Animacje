@@ -24,6 +24,10 @@ Powstała osobna karta pełnej sylwetki Moniki. Zachowuje zatwierdzoną twarz V2
 
 Karta jest roboczą bazą modelowania w stylizowanym filmowym 3D, zgodnym z kierunkiem wizualnym Reven. Tatuaże Moniki opisane w kanonie pozostają obowiązujące w ujęciach, w których ciało jest odsłonięte.
 
+## Wariant sceniczny brunetki Moniki
+
+Dodano osobny wariant Moniki przeznaczony do scen o mocniejszym, eleganckim charakterze. Zachowuje twarz V2, sylwetkę i styl 3D, ale ma ciemnobrązowe włosy, ciemne brwi, ostrzejszy makijaż, ciemniejszą szminkę, białą nieprzezroczystą bieliznę i czarną marynarkę w białe pionowe paski. Wariant nie nadpisuje bazowego wyglądu Moniki.
+
 ## Wzrost Reven i Zadziory
 
 Reven ma 170 cm, a Zadziora 168 cm. Różnica 2 cm jest mała i pozwala na naturalne wspólne sceny. Nie należy sztucznie wyrównywać postaci ani tworzyć kompozycji, w której jedna wygląda na znacznie większą.
