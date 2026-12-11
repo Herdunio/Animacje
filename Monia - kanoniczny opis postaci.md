@@ -1,6 +1,6 @@
 # Monia — kanoniczna karta postaci
 
-**Status:** wersja 1.1, baza referencyjna twarzy i sylwetki
+**Status:** wersja 1.2, baza referencyjna twarzy i sylwetki
 **Data utworzenia:** 2026-12-09
 **Źródło referencji:** folder `Monia/Monia/`, 11 zdjęć JPG z TUTKOWEGO dysku
 **Zastosowanie:** animacje, ilustracje, materiały promocyjne i sceny z udziałem Moniki
@@ -82,4 +82,4 @@ Wizualna karta referencyjna: `Monia - karta wizualna.png`.
 
 ## Główna karta twarzy
 
-`karta-popiersie-twarzy-Monia.png` jest główną referencją do generowania twarzy Moniki. Pokazuje spójne ujęcie frontalne, trzy czwarte oraz profil. Przy kolejnych generacjach najpierw zachować kształt nosa w profilu, linię żuchwy, miękkie policzki, zielonoszare oczy, rudą grzywkę i mały pieprzyk nad lewą stroną górnej wargi.
+`karta-popiersie-twarzy-Monia.png` jest główną referencją do generowania twarzy Moniki. Pokazuje spójne ujęcie frontalne, trzy czwarte oraz profil. Aktualna wersja uwzględnia delikatnie mocniej zaznaczone kości policzkowe, łagodnie spłaszczone i równiejsze przejście czoło–nos oraz nieco wyżej ustawioną brodę przy krótszej odległości między dolną wargą a brodą. Zachowuje zaokrąglony kształt brody, naturalny nos, zielonoszare oczy, rudą grzywkę i mały pieprzyk nad lewą stroną górnej wargi.

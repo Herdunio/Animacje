@@ -14,6 +14,10 @@ Twarz Moniki wymaga osobnej referencji, bo pełna sylwetka i strój odciągają 
 
 Profil jest osobnym testem, a nie dekoracyjnym ujęciem. Pozwala sprawdzić wysunięcie czoła, grzbiet nosa, końcówkę nosa, usta, podbródek i linię żuchwy. W modelu 3D profil należy zatwierdzić przed dodaniem włosów i ubrań.
 
+## Korekta twarzy Moniki na podstawie zdjęcia 3/4
+
+W aktualnej karcie popiersia delikatnie wzmocniono kości policzkowe, spłaszczono i wyrównano przejście czoło–nos w profilu oraz skrócono odległość między dolną wargą a brodą. Broda zachowała swój zaokrąglony kształt. Korekta ma poprawić podobieństwo do Moniki, ale karta nadal pozostaje malowaną interpretacją animowaną, a nie renderem zdjęcia.
+
 ## Wzrost Reven i Zadziory
 
 Reven ma 170 cm, a Zadziora 168 cm. Różnica 2 cm jest mała i pozwala na naturalne wspólne sceny. Nie należy sztucznie wyrównywać postaci ani tworzyć kompozycji, w której jedna wygląda na znacznie większą.
