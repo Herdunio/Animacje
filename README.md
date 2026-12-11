@@ -38,7 +38,7 @@ Zmiana wyglądu, proporcji, wzoru tatuażu, stroju bazowego, wzrostu lub stylu w
 
 ## Ostatni stan
 
-- Monika: główna referencja twarzy to karta popiersia z frontem, trzema czwartymi i profilem. Robocza karta sylwetki zakłada 170 cm, mniejszy biust, posturę Reven jako odniesienie pozy oraz czyste ciało zakryte pełnym strojem.
+- Monika: główna referencja twarzy to karta popiersia z frontem, trzema czwartymi i profilem. Robocza karta sylwetki 3D zakłada 170 cm, mniejszy biust, posturę Reven jako odniesienie pozy oraz czyste ciało zakryte pełnym strojem.
 - Reven: aktualny strój to czarne skórzane spodnie, czarny koronkowy top, rozpięta ramoneska i wysokie czarne buty.
 - Reven ma 170 cm.
 - Zadziora ma 168 cm.

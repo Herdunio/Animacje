@@ -1,6 +1,6 @@
 # Monia — kanoniczna karta postaci
 
-**Status:** wersja 1.3, baza referencyjna twarzy oraz roboczej sylwetki
+**Status:** wersja 1.4, baza referencyjna twarzy oraz roboczej sylwetki
 **Data utworzenia:** 2026-12-09
 **Źródło referencji:** folder `Monia/Monia/`, 11 zdjęć JPG z TUTKOWEGO dysku
 **Zastosowanie:** animacje, ilustracje, materiały promocyjne i sceny z udziałem Moniki
@@ -25,7 +25,7 @@ Monia ma smukłą, kobiecą sylwetkę z wyraźną talią, długimi nogami i natu
 
 Dla bieżącej karty sylwetki przyjęto roboczy wzrost Moniki **170 cm**. Jest to założenie produkcyjne do ustawienia skali i proporcji w Blenderze.
 
-Robocza karta sylwetki używa postury Reven wyłącznie jako odniesienia dla pozy i ustawienia nóg. Nie przenosi tożsamości, twarzy ani tatuaży Reven na Monikę. W tej wersji zastosowano mniejszy, naturalny biust oraz pełne czarne spodnie zakrywające oba uda.
+Robocza karta sylwetki jest wykonana w spójnym, stylizowanym filmowym 3D. Używa postury Reven wyłącznie jako odniesienia dla pozy i ustawienia nóg. Nie przenosi tożsamości, twarzy ani tatuaży Reven na Monikę. W tej wersji zastosowano mniejszy, naturalny biust oraz pełne czarne spodnie zakrywające oba uda.
 
 Na zdjęciach widoczne są długie, ciemne paznokcie, zwykle w kolorze czarnym lub bardzo ciemnym. Ten detal może być zachowany w zbliżeniach dłoni.
 

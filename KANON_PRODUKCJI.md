@@ -56,7 +56,7 @@ Najpierw użyj `Monia - karta popiersia twarzy.png`. Następnie porównaj wynik 
 
 ### Robocza karta sylwetki
 
-Karta `Monia - karta sylwetki czyste ciało v1.png` jest roboczą kartą sylwetki. Przyjmuje 170 cm jako założenie produkcyjne, mniejszy naturalny biust i posturę Reven wyłącznie jako odniesienie pozy. Strój zakrywa oba uda, a ciało w tej karcie jest czyste i pozbawione widocznych tatuaży. Ogólny kanon tatuaży Moniki pozostaje bez zmian.
+Karta `Monia - karta sylwetki czyste ciało v1.png` jest roboczą kartą sylwetki w stylizowanym filmowym 3D. Przyjmuje 170 cm jako założenie produkcyjne, mniejszy naturalny biust i posturę Reven wyłącznie jako odniesienie pozy. Strój zakrywa oba uda, a ciało w tej karcie jest czyste i pozbawione widocznych tatuaży. Ogólny kanon tatuaży Moniki pozostaje bez zmian.
 
 ### Czego nie robić
 
