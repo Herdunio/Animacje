@@ -22,6 +22,10 @@ W aktualnej karcie popiersia delikatnie wzmocniono kości policzkowe, spłaszczo
 
 Reven ma 170 cm, a Zadziora 168 cm. Różnica 2 cm jest mała i pozwala na naturalne wspólne sceny. Nie należy sztucznie wyrównywać postaci ani tworzyć kompozycji, w której jedna wygląda na znacznie większą.
 
+## Sylwetka Reven v2
+
+Reven otrzymała smuklejszą, bardziej naturalną sylwetkę z mniejszym biustem. Proporcje dopasowano do wcześniejszych zdjęć Moniki przy założeniu wzrostu 170 cm. Twarz, włosy, strój i tatuaż prawego ramienia pozostały bez zmian. Tatuaż lewego uda nie był w tej wersji rozstrzygany.
+
 ## Tatuaż Moniki a tatuaże Reven
 
 Monika ma osobisty tatuaż kruka połączonego z aniołem na ramieniu. Ten motyw należy do niej i nie jest cechą Reven. Reven zachowuje tatuaże z własnej karty wizualnej: ornamentalno-roślinny rękaw oraz ornamentalny tatuaż na lewym udzie.
