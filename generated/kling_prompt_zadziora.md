@@ -18,3 +18,7 @@ Then perform one clearly readable leg-crossing action. She uncrosses her legs na
 Maintain perfect identity, wardrobe, anatomy, hand count, leg count, chair geometry, background, lighting, perspective and image composition. Motion should be elegant, restrained and confident, with no sudden movements. This is a stylish psychological-thriller interrogation mood, suggestive but non-explicit, with no nudity, no wardrobe malfunction, no dialogue, no text, no cuts, no new people, no camera angle change, no face morphing, no age change, no identity drift and no redesign of Zadziora.
 
 Audio, if enabled: quiet studio room tone, a very subtle chair creak during the lean-back movement and soft fabric movement during the leg crossing; no music and no speech.
+
+## Final beat
+
+After Zadziora has fully leaned back, placed both hands on the armrests, and completed the clearly reversed leg crossing shown in @image3, hold the final pose steadily. She gives the viewer a subtle, slightly flirtatious and self-assured smile without changing her identity or exaggerating the expression. Approximately two seconds before the end of the film, she gives one clear, natural wink directly to the camera/viewer, then keeps the small confident smile and holds the final pose until the last frame. The wink must be a single readable blink, not a prolonged eye closure, not a facial morph, and not a change of eye color or facial identity.
