@@ -27,6 +27,9 @@ Projekt tworzy spójny świat animowany z powtarzalnymi bohaterami, scenografiam
 | Instrukcja wersji | `BLENDER_ZADZIORA_v001.md` | gotowe |
 | Skrypt sceny i blockoutu | `blender/Zadziora_base_v001.py` | gotowe do uruchomienia w Blenderze |
 | Scena `.blend` | `blender/Zadziora_base_v001.blend` | do zapisania po uruchomieniu skryptu w Blenderze |
+| Dopracowanie głowy | `BLENDER_ZADZIORA_v002.md` | gotowe |
+| Skrypt głowy, piegów i włosów | `blender/Zadziora_head_refinement_v002.py` | gotowe do uruchomienia w Blenderze |
+| Scena `.blend` v002 | `blender/Zadziora_head_refinement_v002.blend` | do zapisania po uruchomieniu skryptu w Blenderze |
 
 Materiały pomocnicze Zadziory i wspólnego stylu znajdują się w `references/Zadziora/`. Karty tożsamości służą do kontroli twarzy i sylwetki; grafiki `STYLE_shared_*` służą wyłącznie do utrzymania wspólnego języka światła i prezentacji.
 
