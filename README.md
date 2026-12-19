@@ -20,6 +20,16 @@ Projekt tworzy spójny świat animowany z powtarzalnymi bohaterami, scenografiam
 | Reven | `Reven - kanoniczny opis postaci.md` | `Reven - karta wizualna.png` | aktualna karta wizualna Reven |
 | Zadziora | `ZADZIORA.md` | `ZADZIORA_clean_reference_v1.png` | `ZADZIORA_clean_reference_v1.png` |
 
+## Pakiet Blenderowy
+
+| Asset | Plik | Status |
+|---|---|---|
+| Instrukcja wersji | `BLENDER_ZADZIORA_v001.md` | gotowe |
+| Skrypt sceny i blockoutu | `blender/Zadziora_base_v001.py` | gotowe do uruchomienia w Blenderze |
+| Scena `.blend` | `blender/Zadziora_base_v001.blend` | do zapisania po uruchomieniu skryptu w Blenderze |
+
+Materiały pomocnicze Zadziory i wspólnego stylu znajdują się w `references/Zadziora/`. Karty tożsamości służą do kontroli twarzy i sylwetki; grafiki `STYLE_shared_*` służą wyłącznie do utrzymania wspólnego języka światła i prezentacji.
+
 ## Rozdzielenie Moniki i Reven
 
 Monika jest właściwą osobą, której zdjęcia znajdują się w folderze `Monia` na TUTKOWYM Dysku. Reven jest osobną, stylizowaną bohaterką wymyśloną na podstawie wcześniejszej karty wizualnej. Nie wolno używać karty Reven jako referencji twarzy Moniki.
@@ -43,3 +53,4 @@ Zmiana wyglądu, proporcji, wzoru tatuażu, stroju bazowego, wzrostu lub stylu w
 - Reven ma 170 cm.
 - Zadziora ma 168 cm.
 - Różnica 2 cm nie wymaga korekty w scenach wspólnych.
+- Zadziora: pierwszy pakiet Blenderowy v001 znajduje się w `BLENDER_ZADZIORA_v001.md` oraz `blender/Zadziora_base_v001.py`.
