@@ -7,7 +7,11 @@ from pathlib import Path
 # Source of truth: ZADZIORA.md, HANDOFF_BLENDER.md, KANON_PRODUKCJI.md
 # This script creates a neutral, fully clothed proxy scene; it does not alter the canonical face.
 
-ROOT = Path(__file__).resolve().parents[1]
+try:
+    _SCRIPT_PATH = Path(__file__).resolve()
+except NameError:
+    _SCRIPT_PATH = Path(bpy.data.filepath).resolve() if bpy.data.filepath else Path.cwd() / 'blender' / 'Zadziora_base_v001.py'
+ROOT = _SCRIPT_PATH.parents[1]
 REFS = {
     "front": ROOT / "ZADZIORA_clean_reference_v1.png",
     "face_sheet": ROOT / "references" / "Zadziora" / "Zadziora_face_identity_reference.png",

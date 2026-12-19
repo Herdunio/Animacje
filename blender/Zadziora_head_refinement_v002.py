@@ -7,7 +7,11 @@ from pathlib import Path
 # Run after Zadziora_base_v001.py or run this file directly from the repository.
 # It rebuilds only the head/hair detail blockout; canonical identity remains controlled by references.
 
-ROOT = Path(__file__).resolve().parents[1]
+try:
+    _SCRIPT_PATH = Path(__file__).resolve()
+except NameError:
+    _SCRIPT_PATH = Path(bpy.data.filepath).resolve() if bpy.data.filepath else Path.cwd() / 'blender' / 'Zadziora_head_refinement_v002.py'
+ROOT = _SCRIPT_PATH.parents[1]
 BASE = ROOT / 'blender' / 'Zadziora_base_v001.py'
 if not bpy.data.objects.get('RIG_Zadziora'):
     exec(compile(BASE.read_text(encoding='utf-8'), str(BASE), 'exec'), globals(), globals())
